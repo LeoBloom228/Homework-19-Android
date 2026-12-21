@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/mapFragment">
+
+    <fragment android:id="@+id/mapFragment"
+        android:name="com.example.weatherapp.MapFragment" android:label="Map" />
+    <fragment android:id="@+id/citiesFragment"
+        android:name="com.example.weatherapp.CitiesFragment" android:label="Cities" />
+    <fragment android:id="@+id/detailFragment"
+        android:name="com.example.weatherapp.DetailFragment" android:label="Weather" />
+</navigation>
